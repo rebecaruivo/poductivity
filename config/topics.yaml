@@ -1,0 +1,48 @@
+topics:
+  - slug: ai-agents
+    description: >
+      Research on LLM agents, tool use, planning, multi-agent systems, and
+      evaluation of autonomous software agents.
+    queries:
+      - "LLM agents tool use"
+      - "multi-agent systems planning"
+    sources: [arxiv, semantic-scholar]
+    feeds: []
+    every_days: 3
+    at: "07:00"
+    lookback_days: 7
+    relevance_floor: 65
+    cap: 25
+    language: en
+
+  - slug: deep learning
+    description: >
+      Computational protein design, generative models for protein structure,
+      and wet-lab validation of designed proteins.
+    queries:
+      - "generative protein design"
+      - "diffusion models protein structure"
+    sources: [arxiv, semantic-scholar]
+    feeds: []
+    every_days: 3
+    at: "07:00"
+    lookback_days: 7
+    relevance_floor: 65
+    cap: 25
+    language: en
+
+  - slug: local-first
+    description: >
+      Local-first software, CRDTs, offline sync, and personal knowledge
+      management tooling.
+    queries:
+      - "local-first software CRDT"
+    sources: [semantic-scholar, rss]
+    feeds:
+      - "https://example.com/feed.xml"
+    every_days: 3
+    at: "07:00"
+    lookback_days: 7
+    relevance_floor: 65
+    cap: 25
+    language: en

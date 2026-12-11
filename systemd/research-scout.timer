@@ -1,0 +1,10 @@
+[Unit]
+Description=Research Scout hourly due-check (topics run on their own cadence)
+
+[Timer]
+OnCalendar=*-*-* *:05:00
+Persistent=true
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target

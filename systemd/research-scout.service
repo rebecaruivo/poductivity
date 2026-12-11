@@ -1,0 +1,8 @@
+[Unit]
+Description=Research Scout scheduled tick
+
+[Service]
+Type=oneshot
+WorkingDirectory=__REPO__
+EnvironmentFile=__REPO__/.env
+ExecStart=__NODE__ __REPO__/src/cli.ts run --scheduled
